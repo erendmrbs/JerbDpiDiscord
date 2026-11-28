@@ -1,6 +1,15 @@
 # Jerb-DpiDiscord
 
-[TR · Türkçe](README.md) | **EN · English**
+<p align="center">
+  <a href="README.md">TR · Türkçe</a> | <b>EN · English</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases/latest/download/JerbDpiDiscord.zip"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD-Latest%20version%20(.zip)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download: latest version (.zip)" height="40"></a>
+  <br>
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases"><img src="https://img.shields.io/github/v/release/erendmrbs/JerbDpiDiscord?label=version&style=flat-square" alt="Latest version"></a>
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases">All releases</a>
+</p>
 
 **Discord Launcher:** A small Windows tray tool that lets you use Discord, which is blocked in Türkiye, **without conflicting with your games**.
 
@@ -130,7 +139,7 @@ The end of the update check is detected by any of these:
 
 ### 1. Download
 
-Download **`JerbDpiDiscord-vX.zip`** from the [**Releases**](https://github.com/erendmrbs/JerbDpiDiscord/releases/latest) page. (Or green **Code** button → **Download ZIP**.) ByeDPI and GoodbyeDPI are included, you don't need to download anything else.
+Download **`JerbDpiDiscord.zip`** (the **DOWNLOAD** button at the top of this page) from the [**Releases**](https://github.com/erendmrbs/JerbDpiDiscord/releases/latest) page. (Or green **Code** button → **Download ZIP**.) ByeDPI and GoodbyeDPI are included, you don't need to download anything else.
 
 **Before extracting (recommended):** Right-click the zip → **Properties** → tick **"Unblock"** at the bottom → **OK.** Then extract it to any folder.
 

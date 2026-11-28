@@ -1,6 +1,15 @@
 # Jerb-DpiDiscord
 
-**TR · Türkçe** | [EN · English](README.en.md)
+<p align="center">
+  <b>TR · Türkçe</b> | <a href="README.en.md">EN · English</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases/latest/download/JerbDpiDiscord.zip"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%C4%B0ND%C4%B0R-Son%20s%C3%BCr%C3%BCm%20(.zip)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="İndir: son sürüm (.zip)" height="40"></a>
+  <br>
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases"><img src="https://img.shields.io/github/v/release/erendmrbs/JerbDpiDiscord?label=s%C3%BCr%C3%BCm&style=flat-square" alt="Son sürüm"></a>
+  <a href="https://github.com/erendmrbs/JerbDpiDiscord/releases">Tüm sürümler</a>
+</p>
 
 **Discord Başlatıcı:** Türkiye'de erişim engeli bulunan Discord'u, **oyunlarla çakışmadan** kullanmanı sağlayan, sistem tepsisinde çalışan küçük bir Windows aracı.
 
@@ -128,7 +137,7 @@ Güncelleme kontrolünün bittiği şu yollardan biriyle anlaşılıyor:
 
 ### 1. İndir
 
-[**Releases**](https://github.com/erendmrbs/JerbDpiDiscord/releases/latest) sayfasından **`JerbDpiDiscord-vX.zip`** dosyasını indir. (Ya da yeşil **Code** butonu → **Download ZIP**.) ByeDPI ve GoodbyeDPI içinde geliyor, ayrıca bir şey indirmene gerek yok.
+[**Releases**](https://github.com/erendmrbs/JerbDpiDiscord/releases/latest) sayfasından **`JerbDpiDiscord.zip`** dosyasını indir (sayfanın en üstündeki **İNDİR** butonu da bunu indiriyor). (Ya da yeşil **Code** butonu → **Download ZIP**.) ByeDPI ve GoodbyeDPI içinde geliyor, ayrıca bir şey indirmene gerek yok.
 
 **Çıkarmadan önce (önerilir):** Zip dosyasına sağ tıkla → **Özellikler** → altta **"Engellemeyi kaldır"** kutusunu işaretle → **Tamam.** Sonra istediğin klasöre çıkar.
 
