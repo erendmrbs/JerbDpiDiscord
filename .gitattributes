@@ -10,3 +10,4 @@ goodbyedpi/discord.txt text eol=crlf
 LICENSE* -text
 goodbyedpi/licenses/* -text
 *.ico binary
+.github/derle.ps1 text eol=crlf
